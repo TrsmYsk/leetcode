@@ -21,4 +21,6 @@ https://github.com/Mahiro-3612/leetcode/pull/1/changes#diff-81c0c53cf7fcbd44f505
 - sortとダブルポインタを使う方法。多人数のシフトで取り組むなら、この方法の方がハッシュマップより自然に感じる。
 
 # step3 10分以内に3回連続ミスなく書く
-
+- hash map法とsort & double pointer法を実装する。
+- hash map: 5分59秒
+- sort & dpointer: 8分54秒
